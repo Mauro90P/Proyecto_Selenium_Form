@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Entorno virtual
+venv/
+.env
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
